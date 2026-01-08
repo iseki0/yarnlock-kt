@@ -1,0 +1,174 @@
+public final class space/iseki/yarnlock/ParseException : java/lang/RuntimeException {
+	public fun <init> (Ljava/lang/String;IIILjava/lang/String;)V
+	public final fun getCol ()I
+	public final fun getFileLoc ()Ljava/lang/String;
+	public final fun getLine ()I
+	public final fun getOffset ()I
+}
+
+public final class space/iseki/yarnlock/ParseResult {
+	public static final field Companion Lspace/iseki/yarnlock/ParseResult$Companion;
+	public fun <init> (Lspace/iseki/yarnlock/ParseResultType;Ljava/util/Map;)V
+	public final fun component1 ()Lspace/iseki/yarnlock/ParseResultType;
+	public final fun component2 ()Ljava/util/Map;
+	public final fun copy (Lspace/iseki/yarnlock/ParseResultType;Ljava/util/Map;)Lspace/iseki/yarnlock/ParseResult;
+	public static synthetic fun copy$default (Lspace/iseki/yarnlock/ParseResult;Lspace/iseki/yarnlock/ParseResultType;Ljava/util/Map;ILjava/lang/Object;)Lspace/iseki/yarnlock/ParseResult;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getObj ()Ljava/util/Map;
+	public final fun getType ()Lspace/iseki/yarnlock/ParseResultType;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class space/iseki/yarnlock/ParseResult$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lspace/iseki/yarnlock/ParseResult$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lspace/iseki/yarnlock/ParseResult;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lspace/iseki/yarnlock/ParseResult;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/ParseResult$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/ParseResultType : java/lang/Enum {
+	public static final field CONFLICT Lspace/iseki/yarnlock/ParseResultType;
+	public static final field Companion Lspace/iseki/yarnlock/ParseResultType$Companion;
+	public static final field MERGE Lspace/iseki/yarnlock/ParseResultType;
+	public static final field SUCCESS Lspace/iseki/yarnlock/ParseResultType;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lspace/iseki/yarnlock/ParseResultType;
+	public static fun values ()[Lspace/iseki/yarnlock/ParseResultType;
+}
+
+public final class space/iseki/yarnlock/ParseResultType$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnLockParserKt {
+	public static final fun parseYarnLock ([BLjava/lang/String;)Lspace/iseki/yarnlock/ParseResult;
+	public static synthetic fun parseYarnLock$default ([BLjava/lang/String;ILjava/lang/Object;)Lspace/iseki/yarnlock/ParseResult;
+}
+
+public abstract class space/iseki/yarnlock/YarnValue {
+	public static final field Companion Lspace/iseki/yarnlock/YarnValue$Companion;
+	public synthetic fun <init> (ILkotlinx/serialization/internal/SerializationConstructorMarker;)V
+	public static final synthetic fun write$Self (Lspace/iseki/yarnlock/YarnValue;Lkotlinx/serialization/encoding/CompositeEncoder;Lkotlinx/serialization/descriptors/SerialDescriptor;)V
+}
+
+public final class space/iseki/yarnlock/YarnValue$BooleanValue : space/iseki/yarnlock/YarnValue {
+	public static final field Companion Lspace/iseki/yarnlock/YarnValue$BooleanValue$Companion;
+	public fun <init> (Z)V
+	public final fun component1 ()Z
+	public final fun copy (Z)Lspace/iseki/yarnlock/YarnValue$BooleanValue;
+	public static synthetic fun copy$default (Lspace/iseki/yarnlock/YarnValue$BooleanValue;ZILjava/lang/Object;)Lspace/iseki/yarnlock/YarnValue$BooleanValue;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class space/iseki/yarnlock/YarnValue$BooleanValue$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lspace/iseki/yarnlock/YarnValue$BooleanValue$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lspace/iseki/yarnlock/YarnValue$BooleanValue;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lspace/iseki/yarnlock/YarnValue$BooleanValue;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$BooleanValue$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$NumberValue : space/iseki/yarnlock/YarnValue {
+	public static final field Companion Lspace/iseki/yarnlock/YarnValue$NumberValue$Companion;
+	public fun <init> (J)V
+	public final fun component1 ()J
+	public final fun copy (J)Lspace/iseki/yarnlock/YarnValue$NumberValue;
+	public static synthetic fun copy$default (Lspace/iseki/yarnlock/YarnValue$NumberValue;JILjava/lang/Object;)Lspace/iseki/yarnlock/YarnValue$NumberValue;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class space/iseki/yarnlock/YarnValue$NumberValue$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lspace/iseki/yarnlock/YarnValue$NumberValue$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lspace/iseki/yarnlock/YarnValue$NumberValue;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lspace/iseki/yarnlock/YarnValue$NumberValue;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$NumberValue$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$ObjectValue : space/iseki/yarnlock/YarnValue {
+	public static final field Companion Lspace/iseki/yarnlock/YarnValue$ObjectValue$Companion;
+	public fun <init> (Ljava/util/Map;)V
+	public final fun component1 ()Ljava/util/Map;
+	public final fun copy (Ljava/util/Map;)Lspace/iseki/yarnlock/YarnValue$ObjectValue;
+	public static synthetic fun copy$default (Lspace/iseki/yarnlock/YarnValue$ObjectValue;Ljava/util/Map;ILjava/lang/Object;)Lspace/iseki/yarnlock/YarnValue$ObjectValue;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/util/Map;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class space/iseki/yarnlock/YarnValue$ObjectValue$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lspace/iseki/yarnlock/YarnValue$ObjectValue$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lspace/iseki/yarnlock/YarnValue$ObjectValue;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lspace/iseki/yarnlock/YarnValue$ObjectValue;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$ObjectValue$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$StringValue : space/iseki/yarnlock/YarnValue {
+	public static final field Companion Lspace/iseki/yarnlock/YarnValue$StringValue$Companion;
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lspace/iseki/yarnlock/YarnValue$StringValue;
+	public static synthetic fun copy$default (Lspace/iseki/yarnlock/YarnValue$StringValue;Ljava/lang/String;ILjava/lang/Object;)Lspace/iseki/yarnlock/YarnValue$StringValue;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class space/iseki/yarnlock/YarnValue$StringValue$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lspace/iseki/yarnlock/YarnValue$StringValue$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lspace/iseki/yarnlock/YarnValue$StringValue;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lspace/iseki/yarnlock/YarnValue$StringValue;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class space/iseki/yarnlock/YarnValue$StringValue$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+

@@ -1,0 +1,183 @@
+// Klib ABI Dump
+// Targets: [js]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <space.iseki.yarnlock:yarnlock-kt>
+final enum class space.iseki.yarnlock/ParseResultType : kotlin/Enum<space.iseki.yarnlock/ParseResultType> { // space.iseki.yarnlock/ParseResultType|null[0]
+    enum entry CONFLICT // space.iseki.yarnlock/ParseResultType.CONFLICT|null[0]
+    enum entry MERGE // space.iseki.yarnlock/ParseResultType.MERGE|null[0]
+    enum entry SUCCESS // space.iseki.yarnlock/ParseResultType.SUCCESS|null[0]
+
+    final val entries // space.iseki.yarnlock/ParseResultType.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<space.iseki.yarnlock/ParseResultType> // space.iseki.yarnlock/ParseResultType.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): space.iseki.yarnlock/ParseResultType // space.iseki.yarnlock/ParseResultType.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<space.iseki.yarnlock/ParseResultType> // space.iseki.yarnlock/ParseResultType.values|values#static(){}[0]
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // space.iseki.yarnlock/ParseResultType.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/ParseResultType> // space.iseki.yarnlock/ParseResultType.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // space.iseki.yarnlock/ParseResultType.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+}
+
+final class space.iseki.yarnlock/ParseException : kotlin/RuntimeException { // space.iseki.yarnlock/ParseException|null[0]
+    constructor <init>(kotlin/String, kotlin/Int, kotlin/Int, kotlin/Int, kotlin/String) // space.iseki.yarnlock/ParseException.<init>|<init>(kotlin.String;kotlin.Int;kotlin.Int;kotlin.Int;kotlin.String){}[0]
+
+    final val col // space.iseki.yarnlock/ParseException.col|{}col[0]
+        final fun <get-col>(): kotlin/Int // space.iseki.yarnlock/ParseException.col.<get-col>|<get-col>(){}[0]
+    final val fileLoc // space.iseki.yarnlock/ParseException.fileLoc|{}fileLoc[0]
+        final fun <get-fileLoc>(): kotlin/String // space.iseki.yarnlock/ParseException.fileLoc.<get-fileLoc>|<get-fileLoc>(){}[0]
+    final val line // space.iseki.yarnlock/ParseException.line|{}line[0]
+        final fun <get-line>(): kotlin/Int // space.iseki.yarnlock/ParseException.line.<get-line>|<get-line>(){}[0]
+    final val offset // space.iseki.yarnlock/ParseException.offset|{}offset[0]
+        final fun <get-offset>(): kotlin/Int // space.iseki.yarnlock/ParseException.offset.<get-offset>|<get-offset>(){}[0]
+}
+
+final class space.iseki.yarnlock/ParseResult { // space.iseki.yarnlock/ParseResult|null[0]
+    constructor <init>(space.iseki.yarnlock/ParseResultType, kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue>) // space.iseki.yarnlock/ParseResult.<init>|<init>(space.iseki.yarnlock.ParseResultType;kotlin.collections.Map<kotlin.String,space.iseki.yarnlock.YarnValue>){}[0]
+
+    final val obj // space.iseki.yarnlock/ParseResult.obj|{}obj[0]
+        final fun <get-obj>(): kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue> // space.iseki.yarnlock/ParseResult.obj.<get-obj>|<get-obj>(){}[0]
+    final val type // space.iseki.yarnlock/ParseResult.type|{}type[0]
+        final fun <get-type>(): space.iseki.yarnlock/ParseResultType // space.iseki.yarnlock/ParseResult.type.<get-type>|<get-type>(){}[0]
+
+    final fun component1(): space.iseki.yarnlock/ParseResultType // space.iseki.yarnlock/ParseResult.component1|component1(){}[0]
+    final fun component2(): kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue> // space.iseki.yarnlock/ParseResult.component2|component2(){}[0]
+    final fun copy(space.iseki.yarnlock/ParseResultType = ..., kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue> = ...): space.iseki.yarnlock/ParseResult // space.iseki.yarnlock/ParseResult.copy|copy(space.iseki.yarnlock.ParseResultType;kotlin.collections.Map<kotlin.String,space.iseki.yarnlock.YarnValue>){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // space.iseki.yarnlock/ParseResult.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // space.iseki.yarnlock/ParseResult.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // space.iseki.yarnlock/ParseResult.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<space.iseki.yarnlock/ParseResult> { // space.iseki.yarnlock/ParseResult.$serializer|null[0]
+        final val descriptor // space.iseki.yarnlock/ParseResult.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // space.iseki.yarnlock/ParseResult.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // space.iseki.yarnlock/ParseResult.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): space.iseki.yarnlock/ParseResult // space.iseki.yarnlock/ParseResult.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, space.iseki.yarnlock/ParseResult) // space.iseki.yarnlock/ParseResult.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;space.iseki.yarnlock.ParseResult){}[0]
+    }
+
+    final object Companion { // space.iseki.yarnlock/ParseResult.Companion|null[0]
+        final val $childSerializers // space.iseki.yarnlock/ParseResult.Companion.$childSerializers|{}$childSerializers[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/ParseResult> // space.iseki.yarnlock/ParseResult.Companion.serializer|serializer(){}[0]
+    }
+}
+
+sealed class space.iseki.yarnlock/YarnValue { // space.iseki.yarnlock/YarnValue|null[0]
+    final class BooleanValue : space.iseki.yarnlock/YarnValue { // space.iseki.yarnlock/YarnValue.BooleanValue|null[0]
+        constructor <init>(kotlin/Boolean) // space.iseki.yarnlock/YarnValue.BooleanValue.<init>|<init>(kotlin.Boolean){}[0]
+
+        final val value // space.iseki.yarnlock/YarnValue.BooleanValue.value|{}value[0]
+            final fun <get-value>(): kotlin/Boolean // space.iseki.yarnlock/YarnValue.BooleanValue.value.<get-value>|<get-value>(){}[0]
+
+        final fun component1(): kotlin/Boolean // space.iseki.yarnlock/YarnValue.BooleanValue.component1|component1(){}[0]
+        final fun copy(kotlin/Boolean = ...): space.iseki.yarnlock/YarnValue.BooleanValue // space.iseki.yarnlock/YarnValue.BooleanValue.copy|copy(kotlin.Boolean){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // space.iseki.yarnlock/YarnValue.BooleanValue.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // space.iseki.yarnlock/YarnValue.BooleanValue.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // space.iseki.yarnlock/YarnValue.BooleanValue.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<space.iseki.yarnlock/YarnValue.BooleanValue> { // space.iseki.yarnlock/YarnValue.BooleanValue.$serializer|null[0]
+            final val descriptor // space.iseki.yarnlock/YarnValue.BooleanValue.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // space.iseki.yarnlock/YarnValue.BooleanValue.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // space.iseki.yarnlock/YarnValue.BooleanValue.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): space.iseki.yarnlock/YarnValue.BooleanValue // space.iseki.yarnlock/YarnValue.BooleanValue.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, space.iseki.yarnlock/YarnValue.BooleanValue) // space.iseki.yarnlock/YarnValue.BooleanValue.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;space.iseki.yarnlock.YarnValue.BooleanValue){}[0]
+        }
+
+        final object Companion { // space.iseki.yarnlock/YarnValue.BooleanValue.Companion|null[0]
+            final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/YarnValue.BooleanValue> // space.iseki.yarnlock/YarnValue.BooleanValue.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final class NumberValue : space.iseki.yarnlock/YarnValue { // space.iseki.yarnlock/YarnValue.NumberValue|null[0]
+        constructor <init>(kotlin/Long) // space.iseki.yarnlock/YarnValue.NumberValue.<init>|<init>(kotlin.Long){}[0]
+
+        final val value // space.iseki.yarnlock/YarnValue.NumberValue.value|{}value[0]
+            final fun <get-value>(): kotlin/Long // space.iseki.yarnlock/YarnValue.NumberValue.value.<get-value>|<get-value>(){}[0]
+
+        final fun component1(): kotlin/Long // space.iseki.yarnlock/YarnValue.NumberValue.component1|component1(){}[0]
+        final fun copy(kotlin/Long = ...): space.iseki.yarnlock/YarnValue.NumberValue // space.iseki.yarnlock/YarnValue.NumberValue.copy|copy(kotlin.Long){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // space.iseki.yarnlock/YarnValue.NumberValue.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // space.iseki.yarnlock/YarnValue.NumberValue.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // space.iseki.yarnlock/YarnValue.NumberValue.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<space.iseki.yarnlock/YarnValue.NumberValue> { // space.iseki.yarnlock/YarnValue.NumberValue.$serializer|null[0]
+            final val descriptor // space.iseki.yarnlock/YarnValue.NumberValue.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // space.iseki.yarnlock/YarnValue.NumberValue.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // space.iseki.yarnlock/YarnValue.NumberValue.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): space.iseki.yarnlock/YarnValue.NumberValue // space.iseki.yarnlock/YarnValue.NumberValue.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, space.iseki.yarnlock/YarnValue.NumberValue) // space.iseki.yarnlock/YarnValue.NumberValue.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;space.iseki.yarnlock.YarnValue.NumberValue){}[0]
+        }
+
+        final object Companion { // space.iseki.yarnlock/YarnValue.NumberValue.Companion|null[0]
+            final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/YarnValue.NumberValue> // space.iseki.yarnlock/YarnValue.NumberValue.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final class ObjectValue : space.iseki.yarnlock/YarnValue { // space.iseki.yarnlock/YarnValue.ObjectValue|null[0]
+        constructor <init>(kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue>) // space.iseki.yarnlock/YarnValue.ObjectValue.<init>|<init>(kotlin.collections.Map<kotlin.String,space.iseki.yarnlock.YarnValue>){}[0]
+
+        final val value // space.iseki.yarnlock/YarnValue.ObjectValue.value|{}value[0]
+            final fun <get-value>(): kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue> // space.iseki.yarnlock/YarnValue.ObjectValue.value.<get-value>|<get-value>(){}[0]
+
+        final fun component1(): kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue> // space.iseki.yarnlock/YarnValue.ObjectValue.component1|component1(){}[0]
+        final fun copy(kotlin.collections/Map<kotlin/String, space.iseki.yarnlock/YarnValue> = ...): space.iseki.yarnlock/YarnValue.ObjectValue // space.iseki.yarnlock/YarnValue.ObjectValue.copy|copy(kotlin.collections.Map<kotlin.String,space.iseki.yarnlock.YarnValue>){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // space.iseki.yarnlock/YarnValue.ObjectValue.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // space.iseki.yarnlock/YarnValue.ObjectValue.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // space.iseki.yarnlock/YarnValue.ObjectValue.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<space.iseki.yarnlock/YarnValue.ObjectValue> { // space.iseki.yarnlock/YarnValue.ObjectValue.$serializer|null[0]
+            final val descriptor // space.iseki.yarnlock/YarnValue.ObjectValue.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // space.iseki.yarnlock/YarnValue.ObjectValue.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // space.iseki.yarnlock/YarnValue.ObjectValue.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): space.iseki.yarnlock/YarnValue.ObjectValue // space.iseki.yarnlock/YarnValue.ObjectValue.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, space.iseki.yarnlock/YarnValue.ObjectValue) // space.iseki.yarnlock/YarnValue.ObjectValue.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;space.iseki.yarnlock.YarnValue.ObjectValue){}[0]
+        }
+
+        final object Companion { // space.iseki.yarnlock/YarnValue.ObjectValue.Companion|null[0]
+            final val $childSerializers // space.iseki.yarnlock/YarnValue.ObjectValue.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/YarnValue.ObjectValue> // space.iseki.yarnlock/YarnValue.ObjectValue.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final class StringValue : space.iseki.yarnlock/YarnValue { // space.iseki.yarnlock/YarnValue.StringValue|null[0]
+        constructor <init>(kotlin/String) // space.iseki.yarnlock/YarnValue.StringValue.<init>|<init>(kotlin.String){}[0]
+
+        final val value // space.iseki.yarnlock/YarnValue.StringValue.value|{}value[0]
+            final fun <get-value>(): kotlin/String // space.iseki.yarnlock/YarnValue.StringValue.value.<get-value>|<get-value>(){}[0]
+
+        final fun component1(): kotlin/String // space.iseki.yarnlock/YarnValue.StringValue.component1|component1(){}[0]
+        final fun copy(kotlin/String = ...): space.iseki.yarnlock/YarnValue.StringValue // space.iseki.yarnlock/YarnValue.StringValue.copy|copy(kotlin.String){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // space.iseki.yarnlock/YarnValue.StringValue.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // space.iseki.yarnlock/YarnValue.StringValue.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // space.iseki.yarnlock/YarnValue.StringValue.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<space.iseki.yarnlock/YarnValue.StringValue> { // space.iseki.yarnlock/YarnValue.StringValue.$serializer|null[0]
+            final val descriptor // space.iseki.yarnlock/YarnValue.StringValue.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // space.iseki.yarnlock/YarnValue.StringValue.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // space.iseki.yarnlock/YarnValue.StringValue.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): space.iseki.yarnlock/YarnValue.StringValue // space.iseki.yarnlock/YarnValue.StringValue.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, space.iseki.yarnlock/YarnValue.StringValue) // space.iseki.yarnlock/YarnValue.StringValue.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;space.iseki.yarnlock.YarnValue.StringValue){}[0]
+        }
+
+        final object Companion { // space.iseki.yarnlock/YarnValue.StringValue.Companion|null[0]
+            final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/YarnValue.StringValue> // space.iseki.yarnlock/YarnValue.StringValue.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // space.iseki.yarnlock/YarnValue.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<space.iseki.yarnlock/YarnValue> // space.iseki.yarnlock/YarnValue.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // space.iseki.yarnlock/YarnValue.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+}
+
+final fun space.iseki.yarnlock/parseYarnLock(kotlin/ByteArray, kotlin/String = ...): space.iseki.yarnlock/ParseResult // space.iseki.yarnlock/parseYarnLock|parseYarnLock(kotlin.ByteArray;kotlin.String){}[0]
